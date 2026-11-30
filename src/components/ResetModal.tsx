@@ -124,7 +124,7 @@ export const ResetModal: React.FC<ResetModalProps> = ({
             </div>
             <div className="flex-1 min-w-0">
               <div className="text-xs font-bold text-rose-900 dark:text-rose-300 mb-0.5">
-                Reiniciar TODO el Progreso (97 Preguntas)
+                Reiniciar TODO el Progreso
               </div>
               <p className="text-[11px] text-slate-600 dark:text-slate-400 leading-relaxed">
                 Borra todas las respuestas guardadas, estadísticas acumuladas y regresa al inicio en Modo Práctica.

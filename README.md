@@ -2,7 +2,7 @@
 
 Simulador interactivo multiexamen para certificaciones AWS, con modos de práctica y examen cronometrado, análisis de respuestas y métricas por categoría. Un menú inicial permite elegir el examen a practicar:
 
-- **AIP-C01** — AWS Certified AI Practitioner (97 preguntas)
+- **AIP-C01** — AWS Certified Generative AI Developer - Professional (119 preguntas)
 - **MLA-C01** — AWS Certified Machine Learning Engineer - Associate (236 preguntas)
 - **SAP-C02** — AWS Certified Solutions Architect - Professional (249 preguntas)
 

@@ -63,7 +63,7 @@ export const StatsBar: React.FC<StatsBarProps> = ({
                 ? 'bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border-indigo-200 dark:border-indigo-800 hover:bg-indigo-100 dark:hover:bg-indigo-900/60'
                 : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700'
             }`}
-            title={isSidebarOpen ? "Ocultar panel (Pantalla completa / Vista amplia)" : "Mostrar panel de preguntas (1-97)"}
+            title={isSidebarOpen ? "Ocultar panel (Pantalla completa / Vista amplia)" : "Mostrar panel de preguntas"}
           >
             {isSidebarOpen ? (
               <>
