@@ -2,6 +2,7 @@ import { Question } from '../types';
 import { AIP_C01_QUESTIONS, AIP_C01_CATEGORIES } from './aip-c01';
 import { MLA_C01_QUESTIONS, MLA_C01_CATEGORIES } from './mla-c01';
 import { SAP_C02_QUESTIONS, SAP_C02_CATEGORIES } from './sap-c02';
+import { DEA_C01_QUESTIONS, DEA_C01_CATEGORIES } from './dea-c01';
 
 export interface ExamDefinition {
   id: string;
@@ -40,6 +41,15 @@ export const EXAMS: ExamDefinition[] = [
     description: 'Diseño de soluciones en entornos organizativos complejos, nuevas arquitecturas, migración y modernización, optimización de costes y mejora continua de resiliencia, seguridad y rendimiento.',
     questions: SAP_C02_QUESTIONS,
     categories: SAP_C02_CATEGORIES,
+  },
+  {
+    id: 'dea-c01',
+    code: 'DEA-C01',
+    name: 'AWS Certified Data Engineer - Associate',
+    badge: 'Data Engineer',
+    description: "Ingesta y transformación de datos, gestión de almacenes de datos, operaciones y soporte, y seguridad y gobernanza de datos en AWS.",
+    questions: DEA_C01_QUESTIONS,
+    categories: DEA_C01_CATEGORIES,
   },
 ];
 
